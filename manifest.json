@@ -1,0 +1,21 @@
+{
+  "id": "ssh-key-installer",
+  "name": "SSH Key Installer",
+  "version": "1.0.0",
+  "author": "Colin Ward",
+  "description": "One-off helper: adds the SSH public key you paste in its settings to the Pi user's authorized_keys, so you can log in without the password. Uninstall it once you're in.",
+  "entry_point": "manager.py",
+  "class_name": "SshKeyInstallerPlugin",
+  "category": "utility",
+  "tags": ["ssh", "utility"],
+  "display_modes": ["ssh-key-installer"],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-11-15",
+      "ledmatrix_min_version": "2.0.0"
+    }
+  ],
+  "config_schema": "config_schema.json",
+  "compatible_versions": [">=2.0.0"]
+}
